@@ -12,6 +12,39 @@ EditorBuildSettings:
     path: Assets/Scenes/LevelSatu.unity
     guid: a6decbe30e1a6bd4ca249a0c3bea6824
   - enabled: 1
+    path: Assets/Scenes/ARScene.unity
+    guid: b3dd8999d8976514a91a6327ca784c45
+  - enabled: 1
+    path: Assets/Scenes/BelajarScene 1.unity
+    guid: 6dd062f39525bc44d962d85e8fc88af8
+  - enabled: 1
+    path: Assets/Scenes/BelajarScene 2.unity
+    guid: 102ce4c9afbe5454b8a6732c56b2ae0a
+  - enabled: 1
+    path: Assets/Scenes/BelajarScene 3.unity
+    guid: 104549df8e8b5f04f8cea5d83602371d
+  - enabled: 1
+    path: Assets/Scenes/GameplayScene.unity
+    guid: 353e6bd2047d3d14d9f5d5be95957bd6
+  - enabled: 1
+    path: Assets/Scenes/LevelDua.unity
+    guid: 0453e599cb6e608419c835e3a23ad18c
+  - enabled: 1
+    path: Assets/Scenes/LevelTiga.unity
+    guid: c5eac871fbd902149b4b9ef8d03b73d1
+  - enabled: 1
+    path: Assets/Scenes/MapLevelScene.unity
+    guid: 4a7503441871c2f4f8a10b1e9ee6cfb4
+  - enabled: 1
+    path: Assets/Scenes/MenuScene.unity
+    guid: 72ce771726d52ce429dfe00bce074b45
+  - enabled: 1
+    path: Assets/Scenes/SampleScene.unity
+    guid: 2cda990e2423bbf4892e6590ba056729
+  - enabled: 1
+    path: Assets/Scenes/SplashScene.unity
+    guid: 6e0f1520feddc174fb834ca8c683b31e
+  - enabled: 1
     path: Assets/Scenes/levelawal.unity
     guid: e66cc6abe7b26c841b9c2bcb3548a00d
   - enabled: 1

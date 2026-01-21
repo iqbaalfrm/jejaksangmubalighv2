@@ -382,7 +382,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 519420028}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -4.5352554, y: 1.05943, z: -10}
+  m_LocalPosition: {x: -4.2254148, y: 1.06057, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -4264,6 +4264,7 @@ GameObject:
   - component: {fileID: 794194599}
   - component: {fileID: 794194598}
   - component: {fileID: 794194600}
+  - component: {fileID: 794194601}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -4403,6 +4404,27 @@ MonoBehaviour:
   jumpableGround:
     serializedVersion: 2
     m_Bits: 8
+--- !u!95 &794194601
+Animator:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 794194595}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 0}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &795945931
 GameObject:
   m_ObjectHideFlags: 0
@@ -4628,7 +4650,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.8378157, y: 0.8843473}
   m_AnchorMax: {x: 0.9850001, y: 0.96936274}
-  m_AnchoredPosition: {x: 0.58221436, y: 2.0099945}
+  m_AnchoredPosition: {x: 0.58221436, y: 2.0100098}
   m_SizeDelta: {x: 10.835693, y: 1.9869995}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &826243615
@@ -5814,7 +5836,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.38449964, y: 0.56933427}
   m_AnchorMax: {x: 0.6143337, y: 0.67600006}
-  m_AnchoredPosition: {x: 0.4999771, y: 0}
+  m_AnchoredPosition: {x: 0.49996948, y: 0}
   m_SizeDelta: {x: 1.7288971, y: -0.02009964}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1522776995
@@ -6899,7 +6921,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 5012dd1e973d9e943ad4b6c1c9db6b85, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 985112d2622b93447bddeab5ed4ee2c1, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
